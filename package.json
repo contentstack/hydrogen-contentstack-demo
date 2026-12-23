@@ -25,7 +25,7 @@
     "contentstack": "^3.17.2",
     "graphql": "^16.6.0",
     "graphql-tag": "^2.12.6",
-    "html-react-parser": "^5.1.10",
+    "html-react-parser": "^6.1.13",
     "isbot": "^5.1.21",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
